@@ -1,0 +1,66 @@
+[
+ {
+  "kod": 0,
+  "irk": "Persian",
+  "indeks": 283,
+  "beklenen": "Persian cat",
+  "agirlik_kategorisi": "Persian cat",
+  "uyusma": true
+ },
+ {
+  "kod": 1,
+  "irk": "Siamese",
+  "indeks": 284,
+  "beklenen": "Siamese cat",
+  "agirlik_kategorisi": "Siamese cat",
+  "uyusma": true
+ },
+ {
+  "kod": 2,
+  "irk": "beagle",
+  "indeks": 162,
+  "beklenen": "beagle",
+  "agirlik_kategorisi": "beagle",
+  "uyusma": true
+ },
+ {
+  "kod": 3,
+  "irk": "chihuahua",
+  "indeks": 151,
+  "beklenen": "Chihuahua",
+  "agirlik_kategorisi": "Chihuahua",
+  "uyusma": true
+ },
+ {
+  "kod": 4,
+  "irk": "pug",
+  "indeks": 254,
+  "beklenen": "pug",
+  "agirlik_kategorisi": "pug",
+  "uyusma": true
+ },
+ {
+  "kod": 5,
+  "irk": "samoyed",
+  "indeks": 258,
+  "beklenen": "Samoyed",
+  "agirlik_kategorisi": "Samoyed",
+  "uyusma": true
+ },
+ {
+  "kod": 6,
+  "irk": "pomeranian",
+  "indeks": 259,
+  "beklenen": "Pomeranian",
+  "agirlik_kategorisi": "Pomeranian",
+  "uyusma": true
+ },
+ {
+  "kod": 7,
+  "irk": "great_pyrenees",
+  "indeks": 257,
+  "beklenen": "Great Pyrenees",
+  "agirlik_kategorisi": "Great Pyrenees",
+  "uyusma": true
+ }
+]

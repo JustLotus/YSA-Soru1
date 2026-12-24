@@ -1,0 +1,9 @@
+,train,val,test
+Persian,80,20,99
+Siamese,79,20,100
+beagle,80,20,100
+chihuahua,80,20,100
+pug,80,20,100
+samoyed,80,20,100
+pomeranian,80,20,100
+great_pyrenees,79,20,100

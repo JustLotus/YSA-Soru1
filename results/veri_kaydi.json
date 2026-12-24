@@ -1,0 +1,19 @@
+{
+ "sayilar": {
+  "train": 638,
+  "val": 160,
+  "test": 799
+ },
+ "haric": {
+  "Persian_259": "trimap ön planı boş",
+  "great_pyrenees_173": "testteki great_pyrenees_89 ile aynı fotoğraf (test korunur)"
+ },
+ "bolme_tohumu": 2026,
+ "aday_cift": 1,
+ "gruplar_arasi_aday": 1,
+ "arsiv_sha256": {
+  "images": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+  "annotations": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91"
+ },
+ "split_sha256": "ce7f4381d429dccb854b34ff9542bf46e29885382536ae10d24427a8eb1f9ab1"
+}

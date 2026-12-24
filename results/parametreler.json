@@ -1,0 +1,32 @@
+{
+ "modeller": [
+  {
+   "deney": "1A",
+   "toplam": 11180616,
+   "egitilebilir": 11180616,
+   "oran": 1.0
+  },
+  {
+   "deney": "1B",
+   "toplam": 11180616,
+   "egitilebilir": 0,
+   "oran": 0.0
+  },
+  {
+   "deney": "1C",
+   "toplam": 11180616,
+   "egitilebilir": 4104,
+   "oran": 0.000367063854084605
+  },
+  {
+   "deney": "1D",
+   "toplam": 11180616,
+   "egitilebilir": 8397832,
+   "oran": 0.7511063791118486
+  }
+ ],
+ "ana_yol_evrisim": 17,
+ "layer4_ana_yol": 4,
+ "projeksiyon": 3,
+ "layer4_projeksiyon": 1
+}

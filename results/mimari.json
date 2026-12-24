@@ -1,0 +1,90 @@
+[
+ {
+  "blok": "conv1",
+  "cikis": [
+   64,
+   112,
+   112
+  ],
+  "parametre": 9408
+ },
+ {
+  "blok": "bn1",
+  "cikis": [
+   64,
+   112,
+   112
+  ],
+  "parametre": 128
+ },
+ {
+  "blok": "relu",
+  "cikis": [
+   64,
+   112,
+   112
+  ],
+  "parametre": 0
+ },
+ {
+  "blok": "maxpool",
+  "cikis": [
+   64,
+   56,
+   56
+  ],
+  "parametre": 0
+ },
+ {
+  "blok": "layer1",
+  "cikis": [
+   64,
+   56,
+   56
+  ],
+  "parametre": 147968
+ },
+ {
+  "blok": "layer2",
+  "cikis": [
+   128,
+   28,
+   28
+  ],
+  "parametre": 525568
+ },
+ {
+  "blok": "layer3",
+  "cikis": [
+   256,
+   14,
+   14
+  ],
+  "parametre": 2099712
+ },
+ {
+  "blok": "layer4",
+  "cikis": [
+   512,
+   7,
+   7
+  ],
+  "parametre": 8393728
+ },
+ {
+  "blok": "avgpool",
+  "cikis": [
+   512,
+   1,
+   1
+  ],
+  "parametre": 0
+ },
+ {
+  "blok": "fc",
+  "cikis": [
+   8
+  ],
+  "parametre": 4104
+ }
+]

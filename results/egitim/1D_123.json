@@ -1,0 +1,88 @@
+{
+ "deney": "1D",
+ "tohum": 123,
+ "en_iyi_epoch": 4,
+ "val_f1": 0.9751485303314571,
+ "epoch_sayisi": 9,
+ "sure_dk": 0.06842781333252787,
+ "tepe_bellek_MB": 1374.25732421875,
+ "baslangic": {
+  "val_f1": 0.9749843652282677,
+  "val_kayip": 0.31475434599520263
+ },
+ "dondurma_kaniti": {
+  "conv1.weight": 0.0,
+  "bn1.running_mean": 0.0,
+  "layer3.1.conv2.weight": 0.0,
+  "layer3.1.bn2.running_mean": 0.0,
+  "layer4.1.conv2.weight": 0.001151115633547306,
+  "layer4.1.bn2.running_mean": 0.03240643069148064,
+  "fc.weight": 0.009503724053502083
+ },
+ "gecmis": [
+  {
+   "epoch": 1,
+   "egitim_kayip": 0.3752977963898997,
+   "egitim_f1": 0.9764777767756567,
+   "val_kayip": 0.3078011586009606,
+   "val_f1": 0.9626368042526579
+  },
+  {
+   "epoch": 2,
+   "egitim_kayip": 0.2387548437499701,
+   "egitim_f1": 0.9858616184750871,
+   "val_kayip": 0.25703596736422163,
+   "val_f1": 0.975
+  },
+  {
+   "epoch": 3,
+   "egitim_kayip": 0.1641137408892563,
+   "egitim_f1": 0.9921552668551354,
+   "val_kayip": 0.2277931325492061,
+   "val_f1": 0.975
+  },
+  {
+   "epoch": 4,
+   "egitim_kayip": 0.13094884386070096,
+   "egitim_f1": 0.9952828334374216,
+   "val_kayip": 0.20062497565275256,
+   "val_f1": 0.9751485303314571
+  },
+  {
+   "epoch": 5,
+   "egitim_kayip": 0.11116088048604589,
+   "egitim_f1": 0.9937106918238994,
+   "val_kayip": 0.183502771286615,
+   "val_f1": 0.975
+  },
+  {
+   "epoch": 6,
+   "egitim_kayip": 0.09018349851887428,
+   "egitim_f1": 0.9952916649833521,
+   "val_kayip": 0.17259332669022615,
+   "val_f1": 0.975
+  },
+  {
+   "epoch": 7,
+   "egitim_kayip": 0.06414277557295318,
+   "egitim_f1": 1.0,
+   "val_kayip": 0.16471169238586642,
+   "val_f1": 0.975
+  },
+  {
+   "epoch": 8,
+   "egitim_kayip": 0.05836224879450559,
+   "egitim_f1": 1.0,
+   "val_kayip": 0.1568266417487044,
+   "val_f1": 0.9751485303314571
+  },
+  {
+   "epoch": 9,
+   "egitim_kayip": 0.054273309063481684,
+   "egitim_f1": 1.0,
+   "val_kayip": 0.15262086385608403,
+   "val_f1": 0.9751485303314571
+  }
+ ],
+ "sha256": "8fc6f23ffa17c885c837626fba2acd288a5a067fc164bac464a15ba6b8e498d1"
+}

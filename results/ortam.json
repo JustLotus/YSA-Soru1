@@ -1,0 +1,19 @@
+{
+ "tarih": "2026-12-23T23:22:01",
+ "python": "3.12.10",
+ "isletim": "Windows-11-10.0.26300-SP0",
+ "islemci": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+ "cuda": "13.2",
+ "gpu": "NVIDIA GeForce RTX 5060 Ti",
+ "gpu_bellek_GB": 15.9,
+ "paketler": {
+  "torch": "2.16.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scikit-learn": "1.10.0",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "pillow": "13.0.0"
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "tarih": "2026-12-23T23:26:01",
+ "config": {
+  "proje": "Soru 1 - CNN, transfer öğrenme, ince ayar ve XAI",
+  "tohumlar": [
+   42,
+   123,
+   2026
+  ],
+  "agirlik": "ResNet18_Weights.IMAGENET1K_V1 (resnet18-f37072fd.pth)",
+  "girdi": {
+   "kisa_kenar": 256,
+   "kirpma": 224,
+   "ort": [
+    0.485,
+    0.456,
+    0.406
+   ],
+   "std": [
+    0.229,
+    0.224,
+    0.225
+   ],
+   "yatay_cevirme_p": 0.5
+  },
+  "egitim": {
+   "batch": 32,
+   "agirlik_curumesi": 0.0001,
+   "maks_epoch": 25,
+   "sabir": 5,
+   "olcut": "doğrulama makro F1 (kesin artış)",
+   "hassasiyet": "float32"
+  },
+  "deneyler": {
+   "1A": {
+    "baslangic": "rastgele",
+    "lr": 0.001,
+    "guncellenen": "tümü"
+   },
+   "1B": {
+    "baslangic": "ImageNet, 8 logit",
+    "guncellenen": "yok"
+   },
+   "1C": {
+    "baslangic": "ImageNet + yeni FC",
+    "lr": 0.001,
+    "guncellenen": "fc"
+   },
+   "1D": {
+    "baslangic": "aynı tohumun en iyi 1C kaydı",
+    "lr_govde": 1e-05,
+    "lr_fc": 0.0001,
+    "guncellenen": "layer4 + fc"
+   }
+  },
+  "xai": {
+   "ornek_tohumu": 2026,
+   "irk_basina": 10,
+   "pencere": 28,
+   "adim": 28,
+   "ust_pay": 0.15,
+   "rastgele_tekrar": 5
+  },
+  "temsil": {
+   "tsne_perplexity": 30,
+   "tsne_tohum": 2026,
+   "tsne_init": "pca"
+  },
+  "bozulma": {
+   "tohum": 2026,
+   "gurultu_std": [
+    0.03,
+    0.08
+   ],
+   "bulaniklik": [
+    [
+     3,
+     0.8
+    ],
+    [
+     7,
+     1.6
+    ]
+   ],
+   "parlaklik": [
+    0.8,
+    1.2
+   ],
+   "kontrast": [
+    0.8,
+    1.2
+   ],
+   "dondurme": [
+    -15,
+    15
+   ],
+   "kapanma_alan": [
+    0.1,
+    0.2
+   ]
+  },
+  "ece_kutu": 10,
+  "karisma_hipotezi": "Samoyed ile Great Pyrenees: ikisi de büyük, uzun ve beyaz tüylü köpek; renk ayırt edici değil."
+ },
+ "config_sha256": "42c4cc529904fa492bbc9fe6e9c3b1953a04e415de702c3ecdb3055659c90f92",
+ "main_sha256": "b49b56adce758130db33706ab3faadacf140da4b3c0e3bda117b49efecae6057",
+ "split_sha256": "ce7f4381d429dccb854b34ff9542bf46e29885382536ae10d24427a8eb1f9ab1",
+ "agirlik_sha256": {
+  "1A_123.pt": "52739c71ba80cb56c4d1b1c894d5b5c2b18ced7935a239ef447b77953543a313",
+  "1A_2026.pt": "4fb08d8cbde4d723f8831c78594dd603f56e687923081687aeb01238b4453bd3",
+  "1A_42.pt": "619befd777f0f5ad4c4ff859930a2c92aa3088a79193d240110e96b1567596be",
+  "1B.pt": "ae1555f51c40b5a8539f2c01e1e90d4142968e9fda4abb06aeb3d771286cb512",
+  "1C_123.pt": "2f782b4f612e0da0fc22299a76705de6e606636a1e937904666acf9217b447cd",
+  "1C_2026.pt": "2149cab8e71f96ede368a0ced586bd345793ccaa9d2c257e70b4810b6cf0cc54",
+  "1C_42.pt": "904423bd1b27d600709c5c60dff8dcf94339064f5755681cc9d6eaf02ff7715f",
+  "1D_123.pt": "8fc6f23ffa17c885c837626fba2acd288a5a067fc164bac464a15ba6b8e498d1",
+  "1D_2026.pt": "ac66896ad0b2081ee808dc5615a9dd9e89c23651920fd1e90ae7292644257e21",
+  "1D_42.pt": "3dc7c97e5a62a2a9710b57ba767dd8be4c26b414e178b946c4f8c1edf0304953"
+ },
+ "val_f1": {
+  "1A": {
+   "42": 0.5285315899725247,
+   "123": 0.33945885770576173,
+   "2026": 0.43225759614156983
+  },
+  "1C": {
+   "42": 0.9687069456003987,
+   "123": 0.9749843652282677,
+   "2026": 0.9687382739212007
+  },
+  "1D": {
+   "42": 0.9626021256236275,
+   "123": 0.9751485303314571,
+   "2026": 0.9687382739212007
+  }
+ },
+ "ortanca_tohum": {
+  "1A": 2026,
+  "1C": 2026,
+  "1D": 2026
+ },
+ "xai_ornekleri": [
+  "Persian_22",
+  "Persian_239",
+  "Persian_262",
+  "Persian_32",
+  "Persian_34",
+  "Persian_43",
+  "Persian_6",
+  "Persian_63",
+  "Persian_76",
+  "Persian_99",
+  "Siamese_228",
+  "Siamese_233",
+  "Siamese_26",
+  "Siamese_59",
+  "Siamese_60",
+  "Siamese_69",
+  "Siamese_75",
+  "Siamese_88",
+  "Siamese_9",
+  "Siamese_95",
+  "beagle_19",
+  "beagle_20",
+  "beagle_204",
+  "beagle_27",
+  "beagle_32",
+  "beagle_46",
+  "beagle_53",
+  "beagle_67",
+  "beagle_80",
+  "beagle_83",
+  "chihuahua_26",
+  "chihuahua_33",
+  "chihuahua_44",
+  "chihuahua_56",
+  "chihuahua_64",
+  "chihuahua_8",
+  "chihuahua_85",
+  "chihuahua_9",
+  "chihuahua_90",
+  "chihuahua_93",
+  "pug_1",
+  "pug_198",
+  "pug_31",
+  "pug_35",
+  "pug_42",
+  "pug_43",
+  "pug_68",
+  "pug_82",
+  "pug_94",
+  "pug_97",
+  "samoyed_192",
+  "samoyed_21",
+  "samoyed_24",
+  "samoyed_40",
+  "samoyed_41",
+  "samoyed_48",
+  "samoyed_56",
+  "samoyed_63",
+  "samoyed_70",
+  "samoyed_91",
+  "pomeranian_1",
+  "pomeranian_192",
+  "pomeranian_38",
+  "pomeranian_43",
+  "pomeranian_54",
+  "pomeranian_76",
+  "pomeranian_78",
+  "pomeranian_85",
+  "pomeranian_86",
+  "pomeranian_98",
+  "great_pyrenees_194",
+  "great_pyrenees_3",
+  "great_pyrenees_36",
+  "great_pyrenees_39",
+  "great_pyrenees_42",
+  "great_pyrenees_6",
+  "great_pyrenees_63",
+  "great_pyrenees_68",
+  "great_pyrenees_71",
+  "great_pyrenees_72"
+ ],
+ "ana_olcut": "makro F1"
+}

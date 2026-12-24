@@ -1,0 +1,17 @@
+{
+ "proje": "Soru 1 - CNN, transfer öğrenme, ince ayar ve XAI",
+ "tohumlar": [42, 123, 2026],
+ "agirlik": "ResNet18_Weights.IMAGENET1K_V1 (resnet18-f37072fd.pth)",
+ "girdi": {"kisa_kenar": 256, "kirpma": 224, "ort": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225], "yatay_cevirme_p": 0.5},
+ "egitim": {"batch": 32, "agirlik_curumesi": 0.0001, "maks_epoch": 25, "sabir": 5, "olcut": "doğrulama makro F1 (kesin artış)", "hassasiyet": "float32"},
+ "deneyler": {
+  "1A": {"baslangic": "rastgele", "lr": 0.001, "guncellenen": "tümü"},
+  "1B": {"baslangic": "ImageNet, 8 logit", "guncellenen": "yok"},
+  "1C": {"baslangic": "ImageNet + yeni FC", "lr": 0.001, "guncellenen": "fc"},
+  "1D": {"baslangic": "aynı tohumun en iyi 1C kaydı", "lr_govde": 0.00001, "lr_fc": 0.0001, "guncellenen": "layer4 + fc"}},
+ "xai": {"ornek_tohumu": 2026, "irk_basina": 10, "pencere": 28, "adim": 28, "ust_pay": 0.15, "rastgele_tekrar": 5},
+ "temsil": {"tsne_perplexity": 30, "tsne_tohum": 2026, "tsne_init": "pca"},
+ "bozulma": {"tohum": 2026, "gurultu_std": [0.03, 0.08], "bulaniklik": [[3, 0.8], [7, 1.6]], "parlaklik": [0.8, 1.2], "kontrast": [0.8, 1.2], "dondurme": [-15, 15], "kapanma_alan": [0.10, 0.20]},
+ "ece_kutu": 10,
+ "karisma_hipotezi": "Samoyed ile Great Pyrenees: ikisi de büyük, uzun ve beyaz tüylü köpek; renk ayırt edici değil."
+}

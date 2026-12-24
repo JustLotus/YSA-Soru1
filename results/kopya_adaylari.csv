@@ -1,0 +1,2 @@
+id1,grup1,id2,grup2,tam_kopya,phash_uzaklik,korelasyon,gruplar_arasi
+great_pyrenees_173,train,great_pyrenees_89,test,False,0,1.0,True
